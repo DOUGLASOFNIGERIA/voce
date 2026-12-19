@@ -1,0 +1,35 @@
+{
+  "expo": {
+    "name": "Voce",
+    "slug": "voce",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "backgroundColor": "#0F766E"
+    },
+    "assetBundlePatterns": ["**/*"],
+    "ios": {
+      "supportsTablet": true,
+      "infoPlist": {
+        "NSSpeechRecognitionUsageDescription": "Voce uses speech recognition to understand your voice commands.",
+        "NSMicrophoneUsageDescription": "Voce needs microphone access to hear your commands."
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#0F766E"
+      },
+      "permissions": ["android.permission.RECORD_AUDIO"]
+    },
+    "plugins": [
+      [
+        "@react-native-voice/voice",
+        {
+          "microphonePermission": "Voce needs microphone access to hear your commands.",
+          "speechRecognitionPermission": "Voce uses speech recognition to understand your voice commands."
+        }
+      ]
+    ]
+  }
+}
